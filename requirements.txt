@@ -1,0 +1,6 @@
+fastapi>=0.135.0
+uvicorn[standard]
+pydantic>=2.10.0
+websockets
+numpy
+python-dotenv
